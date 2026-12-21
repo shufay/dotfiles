@@ -1,0 +1,144 @@
+# ~/.aliases: aliases and helper functions, loaded by ~/.zshrc.
+
+#alias tmux="TERM=screen-256color-bce tmux attach -t base || tmux new -s base"
+alias tmux="TERM=screen-256color tmux"
+alias rm='rm -I'
+
+# Jupyter lab
+alias jl="jupyter-lab"
+
+# CERN
+alias lxplus="ssh -Y ufay@lxplus.cern.ch"
+alias sftp@lxplus="sftp ufay@lxplus.cern.ch"
+
+# CMT cluster
+alias cmt="ssh shufay@cmtrack2.caltech.edu"
+alias sftp@cmt="sftp shufay@cmtrack2.caltech.edu"
+
+# Pauling
+alias pauling="ssh suung@pauling.caltech.edu"
+
+# Reichman Rocks
+alias rocks="ssh rocks"
+
+# Reichman office desktop
+alias office="ssh office_pc"
+
+# Ginsburg
+alias gb="ssh su2254@ginsburg.rcs.columbia.edu"
+alias ruth="ssh su2254@ruth.rcs.columbia.edu"
+alias bader="ssh su2254@bader.rcs.columbia.edu"
+alias sftp@gb="sftp su2254@ginsburg.rcs.columbia.edu"
+
+# ACCESS
+# Bridges-2
+alias br2="ssh shufay@bridges2.psc.edu"
+
+# Expanse
+alias exp="ssh -l shufay expanse.sdsc.xsede.org"
+
+# Delta
+alias delta="ssh shufay@login.delta.ncsa.illinois.edu"
+alias delta1="ssh shufay@dt-login01.delta.ncsa.illinois.edu"
+alias delta2="ssh shufay@dt-login02.delta.ncsa.illinois.edu"
+alias delta3="ssh shufay@dt-login03.delta.ncsa.illinois.edu"
+alias delta4="ssh shufay@dt-login04.delta.ncsa.illinois.edu"
+
+# FASRC
+alias fasrc="ssh shufay@login.rc.fas.harvard.edu"
+alias holy5="ssh shufay@holylogin05.rc.fas.harvard.edu"
+alias holy6="ssh shufay@holylogin06.rc.fas.harvard.edu"
+alias bos5="ssh shufay@boslogin05.rc.fas.harvard.edu"
+
+# Keyboard
+alias ll='ls -alFhG'
+alias la='ls -AG'
+alias l='ls -CG'
+
+# scp helpers. Quote remote wildcards, or zsh will try to match them
+# locally first:  scp_from_rc 'runs/*.h5' .
+
+# scp for Delta
+scp_to_delta() {
+    scp "$1" shufay@login.delta.ncsa.illinois.edu:"$2"
+}
+
+scp_dir_to_delta() {
+    scp -r "$1" shufay@login.delta.ncsa.illinois.edu:"$2"
+}
+
+scp_from_delta() {
+  scp shufay@login.delta.ncsa.illinois.edu:"$1" "$2"
+}
+
+scp_dir_from_delta() {
+  scp -r shufay@login.delta.ncsa.illinois.edu:"$1" "$2"
+}
+
+# scp for Bridges-2
+scp_from_br2() {
+  scp shufay@data.bridges2.psc.edu:"$1" "$2"
+}
+
+scp_dir_from_br2() {
+  scp -r shufay@data.bridges2.psc.edu:"$1" "$2"
+}
+
+scp_to_br2() {
+    scp "$1" shufay@data.bridges2.psc.edu:"$2"
+}
+
+scp_dir_to_br2() {
+    scp -r "$1" shufay@data.bridges2.psc.edu:"$2"
+}
+
+# scp for Ginsburg
+scp_from_gb() {
+  scp su2254@motion.rcs.columbia.edu:"$1" "$2"
+}
+
+scp_dir_from_gb() {
+  scp -r su2254@motion.rcs.columbia.edu:"$1" "$2"
+}
+
+scp_to_gb() {
+    scp "$1" su2254@motion.rcs.columbia.edu:"$2"
+}
+
+scp_dir_to_gb() {
+    scp -r "$1" su2254@motion.rcs.columbia.edu:"$2"
+}
+
+# scp for FASRC
+scp_from_rc() {
+  scp shufay@login.rc.fas.harvard.edu:"$1" "$2"
+}
+
+scp_dir_from_rc() {
+  scp -r shufay@login.rc.fas.harvard.edu:"$1" "$2"
+}
+
+scp_to_rc() {
+    scp "$1" shufay@login.rc.fas.harvard.edu:"$2"
+}
+
+scp_dir_to_rc() {
+    scp -r "$1" shufay@login.rc.fas.harvard.edu:"$2"
+}
+
+# scp for office PC
+scp_from_office() {
+  scp -P 22142 shufay@128.59.114.230:"$1" "$2"
+}
+
+scp_dir_from_office() {
+  scp -r -P 22142 shufay@128.59.114.230:"$1" "$2"
+}
+
+scp_to_office() {
+    scp -P 22142 "$1" shufay@128.59.114.230:"$2"
+}
+
+scp_dir_to_office() {
+    scp -r -P 22142 "$1" shufay@128.59.114.230:"$2"
+}
