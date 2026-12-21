@@ -26,7 +26,7 @@ alias pauling="ssh suung@pauling.caltech.edu"
 # Reichman Rocks
 alias rocks="ssh rocks"
 
-# Office desktop
+# Reichman office desktop
 alias office="ssh office_pc"
 
 # Ginsburg
@@ -36,14 +36,28 @@ alias bader="ssh su2254@bader.rcs.columbia.edu"
 alias sftp@gb="sftp su2254@ginsburg.rcs.columbia.edu"
 alias @gb="su2254@motion.rcs.columbia.edu"
 
-# XSEDE SSO Hub
-alias xs="ssh -l shufay@login.xsede.org"
-
+# ACCESS
 # Bridges-2
 alias br2="ssh shufay@bridges2.psc.edu"
 
 # Expanse
 alias exp="ssh -l shufay expanse.sdsc.xsede.org"
+
+# Delta
+alias delta="ssh shufay@login.delta.ncsa.illinois.edu"
+alias delta1="ssh shufay@dt-login01.delta.ncsa.illinois.edu"
+alias delta2="ssh shufay@dt-login02.delta.ncsa.illinois.edu"
+alias delta3="ssh shufay@dt-login03.delta.ncsa.illinois.edu"
+alias delta4="ssh shufay@dt-login04.delta.ncsa.illinois.edu"
+
+# FASRC
+alias fasrc="ssh shufay@login.rc.fas.harvard.edu"
+alias holy5="ssh shufay@holylogin05.rc.fas.harvard.edu"
+alias holy6="ssh shufay@holylogin06.rc.fas.harvard.edu"
+alias bos5="ssh shufay@boslogin05.rc.fas.harvard.edu"
+
+# Mac mini
+alias mini="ssh shufay@dhcp-10-250-248-18.harvard.edu"
 
 # Keyboard
 alias ll='ls -alFhG'

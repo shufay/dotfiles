@@ -10,3 +10,21 @@
 if [ -f ~/.bash_aliases ]; then
     . ~/.bash_aliases
 fi
+
+
+# >>> juliaup initialize >>>
+
+# !! Contents within this block are managed by juliaup !!
+
+case ":$PATH:" in
+    *:/Users/shufay/.juliaup/bin:*)
+        ;;
+
+    *)
+        export PATH=/Users/shufay/.juliaup/bin${PATH:+:${PATH}}
+        ;;
+esac
+# Tab completion for juliaup and julia channel selection
+[ -f "/Users/shufay/.julia/juliaup/completions/bash.sh" ] && source "/Users/shufay/.julia/juliaup/completions/bash.sh"
+
+# <<< juliaup initialize <<<
