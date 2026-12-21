@@ -42,6 +42,10 @@ alias br2="ssh shufay@bridges2.psc.edu"
 # Expanse
 alias exp="ssh -l shufay expanse.sdsc.xsede.org"
 
+# Slurm
+alias sq="squeue -a | grep shufay"
+alias sqo="squeue -u shufay -o '%i %t %P %M %j'"
+
 # Keyboard
 alias ll='ls -alFhG'
 alias la='ls -AG'
